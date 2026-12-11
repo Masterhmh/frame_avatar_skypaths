@@ -162,7 +162,9 @@
       }
       .card .sub{ margin:0 0 14px; font-size:.86rem; color:var(--muted); text-align:justify; }
 
-      .dist-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+      .dist-grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:10px; }
+      .dist-btn{ grid-column:span 2; }
+      .dist-btn:nth-child(4), .dist-btn:nth-child(5){ grid-column:span 3; }
       .dist-btn{
         appearance:none; position:relative;
         border:1.5px solid var(--panel-border); background:var(--panel);
@@ -369,7 +371,7 @@
       (function(){
         "use strict";
         var SIZE = 1080;
-        var DISTANCES = ["5km","10km","25km","42km","75km","100km"];
+        var DISTANCES = ["10km","25km","42km","75km","100km"];
 
         var canvas = document.getElementById("stage");
         var ctx = canvas.getContext("2d");
